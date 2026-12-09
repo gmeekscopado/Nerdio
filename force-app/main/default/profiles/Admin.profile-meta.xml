@@ -5,9 +5,17 @@
     <description n1:nil="true" />
     <fieldPermissions>
         <editable>true</editable>
+        <field>Account.Field_of_Study__c</field>
+        <readable>true</readable>
+    </fieldPermissions>
+    <fieldPermissions>
+        <editable>true</editable>
         <field>NFL__c.NFL_Teams__c</field>
         <readable>true</readable>
     </fieldPermissions>
+    <layoutAssignments>
+        <layout>Account-Formato de cuentas</layout>
+    </layoutAssignments>
     <layoutAssignments>
         <layout>NFL__c-NFL Layout</layout>
     </layoutAssignments>
